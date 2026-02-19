@@ -1,0 +1,423 @@
+2026-02-19 09:03:31,017 - INFO - Wczytano 40 rekordów z pliku automation/data.csv
+2026-02-19 09:03:31,778 - INFO - Otwieranie strony http://127.0.0.1:8000
+2026-02-19 09:03:31,886 - INFO - Przetwarzanie rekordu 1/40: Anna Maria Cudzich (PESEL: 80081230682)
+2026-02-19 09:03:32,911 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:32,940 - INFO - Rekord 1 zapisany pomyślnie.
+2026-02-19 09:03:32,941 - INFO - Przetwarzanie rekordu 2/40: Fryderyk Kansy (PESEL: 89051150292)
+2026-02-19 09:03:33,641 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:33,659 - INFO - Rekord 2 zapisany pomyślnie.
+2026-02-19 09:03:33,660 - INFO - Przetwarzanie rekordu 3/40: Janina Cierpka (PESEL: 70010711427)
+2026-02-19 09:03:34,360 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:34,394 - INFO - Rekord 3 zapisany pomyślnie.
+2026-02-19 09:03:34,394 - INFO - Przetwarzanie rekordu 4/40: Elżbieta Kalarus (PESEL: 95043070749)
+2026-02-19 09:03:35,230 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:35,295 - INFO - Rekord 4 zapisany pomyślnie.
+2026-02-19 09:03:35,295 - INFO - Przetwarzanie rekordu 5/40: Konstanty Błaszyk (PESEL: 70050444552)
+2026-02-19 09:03:36,056 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:36,074 - INFO - Rekord 5 zapisany pomyślnie.
+2026-02-19 09:03:36,074 - INFO - Przetwarzanie rekordu 6/40: Mikołaj Wicha (PESEL: 89021492256)
+2026-02-19 09:03:36,780 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:36,810 - INFO - Rekord 6 zapisany pomyślnie.
+2026-02-19 09:03:36,810 - INFO - Przetwarzanie rekordu 7/40: Gaja Miąsik (PESEL: 98122354949)
+2026-02-19 09:03:37,591 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:37,635 - INFO - Rekord 7 zapisany pomyślnie.
+2026-02-19 09:03:37,635 - INFO - Przetwarzanie rekordu 8/40: Jerzy Woronko (PESEL: 01320156532)
+2026-02-19 09:03:38,444 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:38,494 - INFO - Rekord 8 zapisany pomyślnie.
+2026-02-19 09:03:38,494 - INFO - Przetwarzanie rekordu 9/40: Krystian Kasper (PESEL: 06322646254)
+2026-02-19 09:03:39,235 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:39,304 - INFO - Rekord 9 zapisany pomyślnie.
+2026-02-19 09:03:39,304 - INFO - Przetwarzanie rekordu 10/40: Justyna Hanusiak (PESEL: 82110159285)
+2026-02-19 09:03:40,040 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:40,059 - INFO - Rekord 10 zapisany pomyślnie.
+2026-02-19 09:03:40,060 - INFO - Przetwarzanie rekordu 11/40: Maksymilian Chlipała (PESEL: 81050487713)
+2026-02-19 09:03:40,778 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:40,844 - INFO - Rekord 11 zapisany pomyślnie.
+2026-02-19 09:03:40,844 - INFO - Przetwarzanie rekordu 12/40: Nela Molak (PESEL: 91051676667)
+2026-02-19 09:03:41,651 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:41,698 - INFO - Rekord 12 zapisany pomyślnie.
+2026-02-19 09:03:41,699 - INFO - Przetwarzanie rekordu 13/40: Bruno Bartocha (PESEL: 80072048779)
+2026-02-19 09:03:42,455 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:42,479 - INFO - Rekord 13 zapisany pomyślnie.
+2026-02-19 09:03:42,479 - INFO - Przetwarzanie rekordu 14/40: Julianna Staniewicz (PESEL: 97122089488)
+2026-02-19 09:03:43,146 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:43,165 - INFO - Rekord 14 zapisany pomyślnie.
+2026-02-19 09:03:43,166 - INFO - Przetwarzanie rekordu 15/40: Ewa Popielarczyk (PESEL: 90042159783)
+2026-02-19 09:03:43,847 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:43,865 - INFO - Rekord 15 zapisany pomyślnie.
+2026-02-19 09:03:43,865 - INFO - Przetwarzanie rekordu 16/40: Sara Pasierbek (PESEL: 87071875641)
+2026-02-19 09:03:44,552 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:44,572 - INFO - Rekord 16 zapisany pomyślnie.
+2026-02-19 09:03:44,572 - INFO - Przetwarzanie rekordu 17/40: Malwina Giedrojć (PESEL: 94101862427)
+2026-02-19 09:03:45,316 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:45,334 - INFO - Rekord 17 zapisany pomyślnie.
+2026-02-19 09:03:45,334 - INFO - Przetwarzanie rekordu 18/40: Aniela Nikołajuk (PESEL: 98122405942)
+2026-02-19 09:03:46,020 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:46,038 - INFO - Rekord 18 zapisany pomyślnie.
+2026-02-19 09:03:46,039 - INFO - Przetwarzanie rekordu 19/40: Eliza Powierża (PESEL: 68123067243)
+2026-02-19 09:03:46,716 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:46,745 - INFO - Rekord 19 zapisany pomyślnie.
+2026-02-19 09:03:46,745 - INFO - Przetwarzanie rekordu 20/40: Aniela Godzwon (PESEL: 67080271625)
+2026-02-19 09:03:47,426 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:47,445 - INFO - Rekord 20 zapisany pomyślnie.
+2026-02-19 09:03:47,445 - INFO - Przetwarzanie rekordu 21/40: Andrzej Węgrzynowicz (PESEL: 81110832857)
+2026-02-19 09:03:48,131 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:48,150 - INFO - Rekord 21 zapisany pomyślnie.
+2026-02-19 09:03:48,150 - INFO - Przetwarzanie rekordu 22/40: Janina Nurek (PESEL: 69062346086)
+2026-02-19 09:03:48,811 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:48,828 - INFO - Rekord 22 zapisany pomyślnie.
+2026-02-19 09:03:48,828 - INFO - Przetwarzanie rekordu 23/40: Marcelina Wocial (PESEL: 00310860462)
+2026-02-19 09:03:49,511 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:49,528 - INFO - Rekord 23 zapisany pomyślnie.
+2026-02-19 09:03:49,528 - INFO - Przetwarzanie rekordu 24/40: Adrianna Uroda (PESEL: 80031555603)
+2026-02-19 09:03:50,205 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:50,231 - INFO - Rekord 24 zapisany pomyślnie.
+2026-02-19 09:03:50,231 - INFO - Przetwarzanie rekordu 25/40: Kacper Brodawka (PESEL: 79040677093)
+2026-02-19 09:03:50,918 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:50,946 - INFO - Rekord 25 zapisany pomyślnie.
+2026-02-19 09:03:50,946 - INFO - Przetwarzanie rekordu 26/40: Róża Ładniak (PESEL: 97071289263)
+2026-02-19 09:03:51,623 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:51,642 - INFO - Rekord 26 zapisany pomyślnie.
+2026-02-19 09:03:51,643 - INFO - Przetwarzanie rekordu 27/40: Cezary Lament (PESEL: 04252543618)
+2026-02-19 09:03:52,330 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:52,349 - INFO - Rekord 27 zapisany pomyślnie.
+2026-02-19 09:03:52,350 - INFO - Przetwarzanie rekordu 28/40: Tobiasz Gągała (PESEL: 69033027673)
+2026-02-19 09:03:53,026 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:53,045 - INFO - Rekord 28 zapisany pomyślnie.
+2026-02-19 09:03:53,045 - INFO - Przetwarzanie rekordu 29/40: Antoni Zacharewicz (PESEL: 87032588931)
+2026-02-19 09:03:53,734 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:53,753 - INFO - Rekord 29 zapisany pomyślnie.
+2026-02-19 09:03:53,753 - INFO - Przetwarzanie rekordu 30/40: Marianna Drygała (PESEL: 03240149726)
+2026-02-19 09:03:54,423 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:54,441 - INFO - Rekord 30 zapisany pomyślnie.
+2026-02-19 09:03:54,441 - INFO - Przetwarzanie rekordu 31/40: Rafał Mulawa (PESEL: 79111081295)
+2026-02-19 09:03:55,116 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:55,135 - INFO - Rekord 31 zapisany pomyślnie.
+2026-02-19 09:03:55,136 - INFO - Przetwarzanie rekordu 32/40: Adam Pasich (PESEL: 86090595451)
+2026-02-19 09:03:55,804 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:55,830 - INFO - Rekord 32 zapisany pomyślnie.
+2026-02-19 09:03:55,830 - INFO - Przetwarzanie rekordu 33/40: Szymon Łepek (PESEL: 87062964376)
+2026-02-19 09:03:56,521 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:56,540 - INFO - Rekord 33 zapisany pomyślnie.
+2026-02-19 09:03:56,540 - INFO - Przetwarzanie rekordu 34/40: Karina Citko (PESEL: 82070387449)
+2026-02-19 09:03:57,230 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:57,253 - INFO - Rekord 34 zapisany pomyślnie.
+2026-02-19 09:03:57,253 - INFO - Przetwarzanie rekordu 35/40: Aniela Gierak (PESEL: 65092991601)
+2026-02-19 09:03:57,946 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:57,964 - INFO - Rekord 35 zapisany pomyślnie.
+2026-02-19 09:03:57,964 - INFO - Przetwarzanie rekordu 36/40: Tomasz Cierpka (PESEL: 73103013413)
+2026-02-19 09:03:58,625 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:58,641 - INFO - Rekord 36 zapisany pomyślnie.
+2026-02-19 09:03:58,641 - INFO - Przetwarzanie rekordu 37/40: Ada Błażejak (PESEL: 97040788425)
+2026-02-19 09:03:59,315 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:03:59,334 - INFO - Rekord 37 zapisany pomyślnie.
+2026-02-19 09:03:59,334 - INFO - Przetwarzanie rekordu 38/40: Maks Wawrzyn (PESEL: 05302171230)
+2026-02-19 09:03:59,997 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:04:00,026 - INFO - Rekord 38 zapisany pomyślnie.
+2026-02-19 09:04:00,026 - INFO - Przetwarzanie rekordu 39/40: Sebastian Pleskot (PESEL: 01270961118)
+2026-02-19 09:04:00,711 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:04:00,728 - INFO - Rekord 39 zapisany pomyślnie.
+2026-02-19 09:04:00,729 - INFO - Przetwarzanie rekordu 40/40: Blanka Pośnik (PESEL: 03260334441)
+2026-02-19 09:04:01,416 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:04:01,435 - INFO - Rekord 40 zapisany pomyślnie.
+2026-02-19 09:04:01,557 - INFO - Zakończono przetwarzanie wszystkich rekordów.
+2026-02-19 09:06:34,108 - INFO - Wczytano 40 rekordów z pliku automation/data.csv
+2026-02-19 09:06:34,866 - INFO - Otwieranie strony http://127.0.0.1:8000
+2026-02-19 09:06:34,936 - INFO - Przetwarzanie rekordu 1/40: Anna Maria Cudzich (PESEL: 80081230682)
+2026-02-19 09:06:35,714 - ERROR - Exception in callback SyncBase._sync.<locals>.<lambda>(<Task finishe... is showing')>) at /home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>(<Task finishe... is showing')>) at /home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py:111>
+Traceback (most recent call last):
+  File "/home/wojciech/anaconda3/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 472, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+                       ^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_browser_context.py", line 163, in <lambda>
+    "dialog", lambda params: self._on_dialog(from_channel(params["dialog"]))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_browser_context.py", line 703, in _on_dialog
+    has_listeners = page.emit(Page.Events.Dialog, dialog) or has_listeners
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 250, in g
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_impl_to_api_mapping.py", line 123, in wrapper_func
+    return handler(
+           ^^^^^^^^
+  File "/home/wojciech/Pulpit/FABRYKA_ANTIGRAVITI/LUTY_2026/p03/automation/main.py", line 74, in <lambda>
+    page.once("dialog", lambda dialog: dialog.accept())
+                                       ^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 7273, in accept
+    self._sync(self._impl_obj.accept(promptText=prompt_text))
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_dialog.py", line 51, in accept
+    await self._channel.send("accept", None, locals_to_params(locals()))
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Dialog.accept: Protocol error (Page.handleJavaScriptDialog): No dialog is showing
+2026-02-19 09:06:35,752 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:35,788 - INFO - Rekord 1 zapisany pomyślnie.
+2026-02-19 09:06:35,788 - INFO - Przetwarzanie rekordu 2/40: Fryderyk Kansy (PESEL: 89051150292)
+2026-02-19 09:06:36,546 - ERROR - Exception in callback SyncBase._sync.<locals>.<lambda>(<Task finishe... is showing')>) at /home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>(<Task finishe... is showing')>) at /home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py:111>
+Traceback (most recent call last):
+  File "/home/wojciech/anaconda3/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 472, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+                       ^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_browser_context.py", line 163, in <lambda>
+    "dialog", lambda params: self._on_dialog(from_channel(params["dialog"]))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_browser_context.py", line 703, in _on_dialog
+    has_listeners = page.emit(Page.Events.Dialog, dialog) or has_listeners
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 250, in g
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_impl_to_api_mapping.py", line 123, in wrapper_func
+    return handler(
+           ^^^^^^^^
+  File "/home/wojciech/Pulpit/FABRYKA_ANTIGRAVITI/LUTY_2026/p03/automation/main.py", line 74, in <lambda>
+    page.once("dialog", lambda dialog: dialog.accept())
+                                       ^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 7273, in accept
+    self._sync(self._impl_obj.accept(promptText=prompt_text))
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_dialog.py", line 51, in accept
+    await self._channel.send("accept", None, locals_to_params(locals()))
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Dialog.accept: Protocol error (Page.handleJavaScriptDialog): No dialog is showing
+2026-02-19 09:06:36,569 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:36,601 - INFO - Rekord 2 zapisany pomyślnie.
+2026-02-19 09:06:36,601 - INFO - Przetwarzanie rekordu 3/40: Janina Cierpka (PESEL: 70010711427)
+2026-02-19 09:06:37,380 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:37,400 - INFO - Rekord 3 zapisany pomyślnie.
+2026-02-19 09:06:37,400 - INFO - Przetwarzanie rekordu 4/40: Elżbieta Kalarus (PESEL: 95043070749)
+2026-02-19 09:06:38,103 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:38,125 - INFO - Rekord 4 zapisany pomyślnie.
+2026-02-19 09:06:38,125 - INFO - Przetwarzanie rekordu 5/40: Konstanty Błaszyk (PESEL: 70050444552)
+2026-02-19 09:06:38,823 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:38,841 - INFO - Rekord 5 zapisany pomyślnie.
+2026-02-19 09:06:38,842 - INFO - Przetwarzanie rekordu 6/40: Mikołaj Wicha (PESEL: 89021492256)
+2026-02-19 09:06:39,517 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:39,542 - INFO - Rekord 6 zapisany pomyślnie.
+2026-02-19 09:06:39,542 - INFO - Przetwarzanie rekordu 7/40: Gaja Miąsik (PESEL: 98122354949)
+2026-02-19 09:06:40,199 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:40,218 - INFO - Rekord 7 zapisany pomyślnie.
+2026-02-19 09:06:40,218 - INFO - Przetwarzanie rekordu 8/40: Jerzy Woronko (PESEL: 01320156532)
+2026-02-19 09:06:40,959 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:40,998 - INFO - Rekord 8 zapisany pomyślnie.
+2026-02-19 09:06:40,998 - INFO - Przetwarzanie rekordu 9/40: Krystian Kasper (PESEL: 06322646254)
+2026-02-19 09:06:41,693 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:41,712 - INFO - Rekord 9 zapisany pomyślnie.
+2026-02-19 09:06:41,712 - INFO - Przetwarzanie rekordu 10/40: Justyna Hanusiak (PESEL: 82110159285)
+2026-02-19 09:06:42,391 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:42,412 - INFO - Rekord 10 zapisany pomyślnie.
+2026-02-19 09:06:42,412 - INFO - Przetwarzanie rekordu 11/40: Maksymilian Chlipała (PESEL: 81050487713)
+2026-02-19 09:06:43,088 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:43,106 - INFO - Rekord 11 zapisany pomyślnie.
+2026-02-19 09:06:43,107 - INFO - Przetwarzanie rekordu 12/40: Nela Molak (PESEL: 91051676667)
+2026-02-19 09:06:43,787 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:43,803 - INFO - Rekord 12 zapisany pomyślnie.
+2026-02-19 09:06:43,803 - INFO - Przetwarzanie rekordu 13/40: Bruno Bartocha (PESEL: 80072048779)
+2026-02-19 09:06:44,478 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:44,501 - INFO - Rekord 13 zapisany pomyślnie.
+2026-02-19 09:06:44,501 - INFO - Przetwarzanie rekordu 14/40: Julianna Staniewicz (PESEL: 97122089488)
+2026-02-19 09:06:45,210 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:45,231 - INFO - Rekord 14 zapisany pomyślnie.
+2026-02-19 09:06:45,231 - INFO - Przetwarzanie rekordu 15/40: Ewa Popielarczyk (PESEL: 90042159783)
+2026-02-19 09:06:45,922 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:45,943 - INFO - Rekord 15 zapisany pomyślnie.
+2026-02-19 09:06:45,943 - INFO - Przetwarzanie rekordu 16/40: Sara Pasierbek (PESEL: 87071875641)
+2026-02-19 09:06:46,619 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:46,636 - INFO - Rekord 16 zapisany pomyślnie.
+2026-02-19 09:06:46,636 - INFO - Przetwarzanie rekordu 17/40: Malwina Giedrojć (PESEL: 94101862427)
+2026-02-19 09:06:47,319 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:47,337 - INFO - Rekord 17 zapisany pomyślnie.
+2026-02-19 09:06:47,337 - INFO - Przetwarzanie rekordu 18/40: Aniela Nikołajuk (PESEL: 98122405942)
+2026-02-19 09:06:48,024 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:48,044 - INFO - Rekord 18 zapisany pomyślnie.
+2026-02-19 09:06:48,045 - INFO - Przetwarzanie rekordu 19/40: Eliza Powierża (PESEL: 68123067243)
+2026-02-19 09:06:48,720 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:48,739 - INFO - Rekord 19 zapisany pomyślnie.
+2026-02-19 09:06:48,739 - INFO - Przetwarzanie rekordu 20/40: Aniela Godzwon (PESEL: 67080271625)
+2026-02-19 09:06:49,437 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:49,458 - INFO - Rekord 20 zapisany pomyślnie.
+2026-02-19 09:06:49,458 - INFO - Przetwarzanie rekordu 21/40: Andrzej Węgrzynowicz (PESEL: 81110832857)
+2026-02-19 09:06:50,141 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:50,161 - INFO - Rekord 21 zapisany pomyślnie.
+2026-02-19 09:06:50,161 - INFO - Przetwarzanie rekordu 22/40: Janina Nurek (PESEL: 69062346086)
+2026-02-19 09:06:50,841 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:50,861 - INFO - Rekord 22 zapisany pomyślnie.
+2026-02-19 09:06:50,861 - INFO - Przetwarzanie rekordu 23/40: Marcelina Wocial (PESEL: 00310860462)
+2026-02-19 09:06:51,556 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:51,608 - INFO - Rekord 23 zapisany pomyślnie.
+2026-02-19 09:06:51,608 - INFO - Przetwarzanie rekordu 24/40: Adrianna Uroda (PESEL: 80031555603)
+2026-02-19 09:06:52,378 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:52,397 - INFO - Rekord 24 zapisany pomyślnie.
+2026-02-19 09:06:52,397 - INFO - Przetwarzanie rekordu 25/40: Kacper Brodawka (PESEL: 79040677093)
+2026-02-19 09:06:53,059 - ERROR - Exception in callback SyncBase._sync.<locals>.<lambda>(<Task finishe... is showing')>) at /home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py:111
+handle: <Handle SyncBase._sync.<locals>.<lambda>(<Task finishe... is showing')>) at /home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py:111>
+Traceback (most recent call last):
+  File "/home/wojciech/anaconda3/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 111, in <lambda>
+    task.add_done_callback(lambda _: g_self.switch())
+                                     ^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 472, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+                       ^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_browser_context.py", line 163, in <lambda>
+    "dialog", lambda params: self._on_dialog(from_channel(params["dialog"]))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_browser_context.py", line 703, in _on_dialog
+    has_listeners = page.emit(Page.Events.Dialog, dialog) or has_listeners
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/pyee/base.py", line 250, in g
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_impl_to_api_mapping.py", line 123, in wrapper_func
+    return handler(
+           ^^^^^^^^
+  File "/home/wojciech/Pulpit/FABRYKA_ANTIGRAVITI/LUTY_2026/p03/automation/main.py", line 74, in <lambda>
+    page.once("dialog", lambda dialog: dialog.accept())
+                                       ^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 7273, in accept
+    self._sync(self._impl_obj.accept(promptText=prompt_text))
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_dialog.py", line 51, in accept
+    await self._channel.send("accept", None, locals_to_params(locals()))
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wojciech/anaconda3/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Dialog.accept: Protocol error (Page.handleJavaScriptDialog): No dialog is showing
+2026-02-19 09:06:53,092 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:53,112 - INFO - Rekord 25 zapisany pomyślnie.
+2026-02-19 09:06:53,112 - INFO - Przetwarzanie rekordu 26/40: Róża Ładniak (PESEL: 97071289263)
+2026-02-19 09:06:53,796 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:53,815 - INFO - Rekord 26 zapisany pomyślnie.
+2026-02-19 09:06:53,815 - INFO - Przetwarzanie rekordu 27/40: Cezary Lament (PESEL: 04252543618)
+2026-02-19 09:06:54,518 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:54,549 - INFO - Rekord 27 zapisany pomyślnie.
+2026-02-19 09:06:54,549 - INFO - Przetwarzanie rekordu 28/40: Tobiasz Gągała (PESEL: 69033027673)
+2026-02-19 09:06:55,327 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:55,347 - INFO - Rekord 28 zapisany pomyślnie.
+2026-02-19 09:06:55,347 - INFO - Przetwarzanie rekordu 29/40: Antoni Zacharewicz (PESEL: 87032588931)
+2026-02-19 09:06:56,016 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:56,043 - INFO - Rekord 29 zapisany pomyślnie.
+2026-02-19 09:06:56,043 - INFO - Przetwarzanie rekordu 30/40: Marianna Drygała (PESEL: 03240149726)
+2026-02-19 09:06:56,751 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:56,772 - INFO - Rekord 30 zapisany pomyślnie.
+2026-02-19 09:06:56,772 - INFO - Przetwarzanie rekordu 31/40: Rafał Mulawa (PESEL: 79111081295)
+2026-02-19 09:06:57,455 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:57,473 - INFO - Rekord 31 zapisany pomyślnie.
+2026-02-19 09:06:57,473 - INFO - Przetwarzanie rekordu 32/40: Adam Pasich (PESEL: 86090595451)
+2026-02-19 09:06:58,145 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:58,163 - INFO - Rekord 32 zapisany pomyślnie.
+2026-02-19 09:06:58,163 - INFO - Przetwarzanie rekordu 33/40: Szymon Łepek (PESEL: 87062964376)
+2026-02-19 09:06:58,815 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:58,833 - INFO - Rekord 33 zapisany pomyślnie.
+2026-02-19 09:06:58,833 - INFO - Przetwarzanie rekordu 34/40: Karina Citko (PESEL: 82070387449)
+2026-02-19 09:06:59,548 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:06:59,564 - INFO - Rekord 34 zapisany pomyślnie.
+2026-02-19 09:06:59,564 - INFO - Przetwarzanie rekordu 35/40: Aniela Gierak (PESEL: 65092991601)
+2026-02-19 09:07:00,286 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:07:00,305 - INFO - Rekord 35 zapisany pomyślnie.
+2026-02-19 09:07:00,305 - INFO - Przetwarzanie rekordu 36/40: Tomasz Cierpka (PESEL: 73103013413)
+2026-02-19 09:07:00,967 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:07:00,983 - INFO - Rekord 36 zapisany pomyślnie.
+2026-02-19 09:07:00,983 - INFO - Przetwarzanie rekordu 37/40: Ada Błażejak (PESEL: 97040788425)
+2026-02-19 09:07:01,695 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:07:01,716 - INFO - Rekord 37 zapisany pomyślnie.
+2026-02-19 09:07:01,716 - INFO - Przetwarzanie rekordu 38/40: Maks Wawrzyn (PESEL: 05302171230)
+2026-02-19 09:07:02,417 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:07:02,436 - INFO - Rekord 38 zapisany pomyślnie.
+2026-02-19 09:07:02,436 - INFO - Przetwarzanie rekordu 39/40: Sebastian Pleskot (PESEL: 01270961118)
+2026-02-19 09:07:03,115 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:07:03,133 - INFO - Rekord 39 zapisany pomyślnie.
+2026-02-19 09:07:03,133 - INFO - Przetwarzanie rekordu 40/40: Blanka Pośnik (PESEL: 03260334441)
+2026-02-19 09:07:03,815 - INFO - Oczekiwanie na załadowanie formularza...
+2026-02-19 09:07:03,835 - INFO - Rekord 40 zapisany pomyślnie.
+2026-02-19 09:07:03,959 - INFO - Zakończono przetwarzanie wszystkich rekordów.

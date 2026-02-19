@@ -1,0 +1,2 @@
+playwright>=1.41.0
+faker>=23.0.0

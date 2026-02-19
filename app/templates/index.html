@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dane uczestnika kursu</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Dane uczestnika kursu</h1>
+            <div id="counter-box">
+                Wypełnione pola: <span id="filled-count">0</span>/20
+            </div>
+        </header>
+
+        <div id="search-section">
+            <h3>Wyszukiwanie uczestnika</h3>
+            <div class="search-controls">
+                <input type="text" id="search-input" placeholder="Wpisz nazwisko...">
+                <button type="button" id="btn-search">Znajdź</button>
+            </div>
+            <ul id="search-results" class="hidden"></ul>
+        </div>
+
+        <form id="participant-form">
+            <div class="form-grid">
+                <!-- 1. Imię -->
+                <div class="form-group">
+                    <label for="first_name">Imię *</label>
+                    <input type="text" id="first_name" name="first_name" required>
+                </div>
+                
+                <!-- 2. Drugie imię -->
+                <div class="form-group">
+                    <label for="middle_name">Drugie imię</label>
+                    <input type="text" id="middle_name" name="middle_name">
+                </div>
+
+                <!-- 3. Nazwisko -->
+                <div class="form-group">
+                    <label for="last_name">Nazwisko *</label>
+                    <input type="text" id="last_name" name="last_name" required>
+                </div>
+
+                <!-- 4. Nazwisko panieńskie -->
+                <div class="form-group">
+                    <label for="maiden_name">Nazwisko panieńskie</label>
+                    <input type="text" id="maiden_name" name="maiden_name">
+                </div>
+
+                <!-- 5. Data urodzenia -->
+                <div class="form-group">
+                    <label for="birth_date">Data urodzenia *</label>
+                    <input type="date" id="birth_date" name="birth_date" required>
+                </div>
+
+                <!-- 6. Miejsce urodzenia -->
+                <div class="form-group">
+                    <label for="birth_place">Miejsce urodzenia *</label>
+                    <input type="text" id="birth_place" name="birth_place" required>
+                </div>
+
+                <!-- 7. Obywatelstwo -->
+                <div class="form-group">
+                    <label for="citizenship">Obywatelstwo *</label>
+                    <input type="text" id="citizenship" name="citizenship" required>
+                </div>
+
+                <!-- 8. Numer PESEL -->
+                <div class="form-group">
+                    <label for="pesel">Numer PESEL *</label>
+                    <input type="text" id="pesel" name="pesel" maxlength="11" pattern="\d{11}" title="11 cyfr" required>
+                </div>
+
+                <!-- 9. Numer dowodu osobistego lub paszportu -->
+                <div class="form-group">
+                    <label for="id_document_number">Nr dowodu / paszportu *</label>
+                    <input type="text" id="id_document_number" name="id_document_number" required>
+                </div>
+
+                <!-- 10. Adres zamieszkania -->
+                <div class="form-group full-width">
+                    <label for="address_street">Adres zamieszkania (ulica, nr domu/lokalu) *</label>
+                    <input type="text" id="address_street" name="address_street" required>
+                </div>
+
+                <!-- 11. Kod pocztowy -->
+                <div class="form-group">
+                    <label for="postal_code">Kod pocztowy *</label>
+                    <input type="text" id="postal_code" name="postal_code" required>
+                </div>
+
+                <!-- 12. Miejscowość -->
+                <div class="form-group">
+                    <label for="city">Miejscowość *</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+
+                <!-- 13. Województwo -->
+                <div class="form-group">
+                    <label for="voivodeship">Województwo *</label>
+                    <input type="text" id="voivodeship" name="voivodeship" required>
+                </div>
+
+                <!-- 14. Numer telefonu kontaktowego -->
+                <div class="form-group">
+                    <label for="phone_number">Numer telefonu *</label>
+                    <input type="tel" id="phone_number" name="phone_number" required>
+                </div>
+
+                <!-- 15. Adres e-mail -->
+                <div class="form-group full-width">
+                    <label for="email">Adres e-mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <!-- 16. Wykształcenie -->
+                <div class="form-group">
+                    <label for="education">Wykształcenie *</label>
+                    <select id="education" name="education" required>
+                        <option value="">Wybierz...</option>
+                        <option value="podstawowe">Podstawowe</option>
+                        <option value="zawodowe">Zawodowe</option>
+                        <option value="średnie">Średnie</option>
+                        <option value="wyższe licencjat">Wyższe (licencjat/inżynier)</option>
+                        <option value="wyższe magisterskie">Wyższe (magister)</option>
+                    </select>
+                </div>
+
+                <!-- 17. Zawód wykonywany lub stanowisko -->
+                <div class="form-group">
+                    <label for="profession">Zawód / Stanowisko *</label>
+                    <input type="text" id="profession" name="profession" required>
+                </div>
+
+                <!-- 18. Status zawodowy -->
+                <div class="form-group">
+                    <label for="occupational_status">Status zawodowy *</label>
+                    <select id="occupational_status" name="occupational_status" required>
+                        <option value="">Wybierz...</option>
+                        <option value="pracujący">Pracujący</option>
+                        <option value="bezrobotny">Bezrobotny</option>
+                        <option value="student">Student</option>
+                        <option value="przedsiębiorca">Przedsiębiorca</option>
+                        <option value="inne">Inne</option>
+                    </select>
+                </div>
+
+                <!-- 19. Doświadczenie -->
+                <div class="form-group full-width">
+                    <label for="experience">Doświadczenie związane z tematyką kursu</label>
+                    <textarea id="experience" name="experience" rows="3"></textarea>
+                </div>
+
+                <!-- 20. Motywacja -->
+                <div class="form-group full-width">
+                    <label for="motivation">Motywacja do udziału w kursie</label>
+                    <textarea id="motivation" name="motivation" rows="3"></textarea>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="btn-save">Zapisz</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
