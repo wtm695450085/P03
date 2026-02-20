@@ -1,11 +1,189 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dane uczestnika kursu</title>
     <link rel="stylesheet" href="/static/style.css">
+    <style>
+        /* === LIVE PANEL === */
+        #live-panel {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border: 1px solid #0f3460;
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        #db-counter-box {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #e0e0e0;
+            font-size: 15px;
+        }
+
+        #db-counter-box .count-badge {
+            background: linear-gradient(135deg, #00b4d8, #0077b6);
+            color: #fff;
+            font-size: 22px;
+            font-weight: 700;
+            min-width: 52px;
+            text-align: center;
+            padding: 4px 14px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 180, 216, 0.4);
+            transition: all 0.4s ease;
+        }
+
+        #db-counter-box .count-badge.bump {
+            transform: scale(1.2);
+            background: linear-gradient(135deg, #06d6a0, #118ab2);
+        }
+
+        #auto-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #a0a0b0;
+            padding: 4px 12px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        #auto-status.active {
+            border-color: #06d6a0;
+            color: #06d6a0;
+            background: rgba(6, 214, 160, 0.08);
+        }
+
+        #auto-status .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #555;
+        }
+
+        #auto-status.active .dot {
+            background: #06d6a0;
+            animation: pulse-dot 1.2s infinite;
+        }
+
+        @keyframes pulse-dot {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.4;
+                transform: scale(0.7);
+            }
+        }
+
+        /* === LIVE FEED === */
+        #live-feed {
+            background: rgba(15, 52, 96, 0.15);
+            border: 1px solid #1a3a5c;
+            border-radius: 10px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+        }
+
+        #live-feed h4 {
+            color: #7090b0;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0 0 8px 0;
+        }
+
+        #recent-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #recent-list li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 0;
+            font-size: 13px;
+            color: #c0c0d0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            animation: slide-in 0.3s ease;
+        }
+
+        #recent-list li:last-child {
+            border-bottom: none;
+        }
+
+        #recent-list li .rec-id {
+            color: #4a7a9b;
+            font-size: 11px;
+            min-width: 36px;
+        }
+
+        #recent-list li .rec-name {
+            color: #e0e0f0;
+            font-weight: 500;
+        }
+
+        #recent-list li .rec-time {
+            color: #666;
+            font-size: 11px;
+            margin-left: auto;
+        }
+
+        @keyframes slide-in {
+            from {
+                opacity: 0;
+                transform: translateX(-10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Auto-import progress bar */
+        #import-progress-bar-container {
+            display: none;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        #import-progress-bar-container.visible {
+            display: block;
+        }
+
+        #import-progress-bar {
+            height: 4px;
+            background: linear-gradient(90deg, #00b4d8, #06d6a0);
+            border-radius: 2px;
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+
+        #import-progress-label {
+            font-size: 11px;
+            color: #7090b0;
+            margin-top: 4px;
+        }
+    </style>
 </head>
+
 <body>
 
     <div class="container">
@@ -15,6 +193,32 @@
                 Wypełnione pola: <span id="filled-count">0</span>/20
             </div>
         </header>
+
+        <!-- LIVE PANEL — licznik bazy + status automatu -->
+        <div id="live-panel">
+            <div id="db-counter-box">
+                <span>👥 Uczestników w bazie:</span>
+                <span class="count-badge" id="db-count">—</span>
+            </div>
+
+            <div id="auto-status">
+                <div class="dot"></div>
+                <span id="auto-status-text">Gotowy</span>
+            </div>
+
+            <div id="import-progress-bar-container">
+                <div id="import-progress-bar"></div>
+                <div id="import-progress-label"></div>
+            </div>
+        </div>
+
+        <!-- LIVE FEED — ostatnio dodani -->
+        <div id="live-feed">
+            <h4>🕐 Ostatnio dodani</h4>
+            <ul id="recent-list">
+                <li><span style="color:#555">Ładowanie...</span></li>
+            </ul>
+        </div>
 
         <div id="search-section">
             <h3>Wyszukiwanie uczestnika</h3>
@@ -32,7 +236,7 @@
                     <label for="first_name">Imię *</label>
                     <input type="text" id="first_name" name="first_name" required>
                 </div>
-                
+
                 <!-- 2. Drugie imię -->
                 <div class="form-group">
                     <label for="middle_name">Drugie imię</label>
@@ -171,4 +375,5 @@
 
     <script src="/static/script.js"></script>
 </body>
+
 </html>

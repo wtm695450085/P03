@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Import w Toku...</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        #log-container {
+            background: #000;
+            color: #0f0;
+            padding: 20px;
+            height: 400px;
+            overflow-y: auto;
+            font-family: monospace;
+            border-radius: 8px;
+        }
+
+        .log-entry {
+            margin-bottom: 5px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 2px;
+        }
+
+        .success {
+            color: #0f0;
+        }
+
+        .error {
+            color: #f00;
+        }
+
+        .info {
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Import Danych</h1>
+    <p>Plik: {{ filename }}</p>
+    <p>Mapowanie zatwierdzone. Rozpoczynanie procesu...</p>
+
+    <div id="log-container">
+        <!-- Logs will appear here via WebSocket or Polling -->
+        <div class="log-entry info">Inicjalizacja silnika...</div>
+    </div>
+
+    <script>
+        console.log("Mapping:", {{ mapping_json | safe }});
+
+        const logContainer = document.getElementById('log-container');
+        let knownLogCount = 0;
+
+        function fetchLogs() {
+            fetch('/logs')
+                .then(response => response.json())
+                .then(data => {
+                    const logs = data.logs;
+                    if (logs.length > knownLogCount) {
+                        // Append only new logs
+                        for (let i = knownLogCount; i < logs.length; i++) {
+                            logContainer.innerHTML += logs[i];
+                        }
+                        knownLogCount = logs.length;
+                        // Auto-scroll to bottom
+                        logContainer.scrollTop = logContainer.scrollHeight;
+                    }
+                })
+                .catch(err => console.error("Log fetch error:", err));
+        }
+
+        // Poll every 1 second
+        setInterval(fetchLogs, 1000);
+    </script>
+</body>
+
+</html>

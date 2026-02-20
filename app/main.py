@@ -33,9 +33,6 @@ async def create_participant(participant: ParticipantCreate):
             raise HTTPException(status_code=400, detail="Uczestnik o podanym numerze PESEL lub numerze dokumentu już istnieje.")
 
         # Insert new participant
-        # DuckDB generic insert. 
-        # Using a parameterized query to prevent SQL injection.
-        # We need to list columns explicitly or trust the order. Explicit is safer.
         query = """
             INSERT INTO participants (
                 first_name, middle_name, last_name, maiden_name, birth_date, birth_place,
@@ -81,10 +78,7 @@ async def search_participants(query: str):
 
     conn = get_db_connection()
     try:
-        # Search by last_name with prefix match (LIKE 'query%')
         sql = "SELECT * FROM participants WHERE last_name ILIKE ?"
-        # ILIKE is case-insensitive in Postgres/DuckDB usually
-        
         rows = conn.execute(sql, [f"{query}%"]).fetchall()
         
         results = []
@@ -97,12 +91,8 @@ async def search_participants(query: str):
         
         for row in rows:
             data = dict(zip(columns, row))
-            # Convert generic types to match Pydantic expectations if needed
-            # Dates might come as native date objects, which Pydantic handles.
-            # created_at might be datetime.
             if data['created_at']:
                 data['created_at'] = str(data['created_at'])
-            
             results.append(data)
             
         return results
@@ -113,3 +103,41 @@ async def search_participants(query: str):
     finally:
         conn.close()
 
+
+@app.get("/api/count")
+async def get_participant_count():
+    """Zwraca liczbę uczestników w bazie — używany przez licznik live na stronie."""
+    conn = get_db_connection()
+    try:
+        result = conn.execute("SELECT COUNT(*) FROM participants").fetchone()
+        count = result[0] if result else 0
+        return JSONResponse(content={"count": count})
+    except Exception as e:
+        return JSONResponse(content={"count": 0, "error": str(e)})
+    finally:
+        conn.close()
+
+
+@app.get("/api/recent")
+async def get_recent_participants(limit: int = 5):
+    """Zwraca ostatnio dodanych uczestników — używany przez live feed na stronie."""
+    conn = get_db_connection()
+    try:
+        rows = conn.execute(
+            "SELECT id, first_name, last_name, created_at FROM participants ORDER BY id DESC LIMIT ?",
+            [limit]
+        ).fetchall()
+        result = [
+            {
+                "id": r[0],
+                "first_name": r[1],
+                "last_name": r[2],
+                "created_at": str(r[3])
+            }
+            for r in rows
+        ]
+        return JSONResponse(content={"recent": result})
+    except Exception as e:
+        return JSONResponse(content={"recent": [], "error": str(e)})
+    finally:
+        conn.close()

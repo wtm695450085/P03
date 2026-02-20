@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bulk Import - Podgląd CSV</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .actions {
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Podgląd i Mapowanie Kolumn: {{ filename }}</h1>
+
+    <div class="row" style="display: flex; gap: 20px;">
+        <div class="col" style="flex: 2;">
+            <h3>Podgląd Danych (5 pierwszych wierszy)</h3>
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            {% for header in headers %}
+                            <th>{{ header }}</th>
+                            {% endfor %}
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in data %}
+                        <tr>
+                            {% for cell in row %}
+                            <td>{{ cell }}</td>
+                            {% endfor %}
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="col" style="flex: 1; padding: 20px; background: #f9f9f9; border-left: 1px solid #ddd;">
+            <h3>Mapowanie Pól</h3>
+            <form action="/confirm_mapping" method="post">
+                <p>Zweryfikuj automatyczne dopasowanie kolumn do pól formularza.</p>
+
+                {% for field in target_fields %}
+                <div style="margin-bottom: 15px;">
+                    <label style="display:block; font-weight:bold; margin-bottom: 5px;">{{ field }}</label>
+                    <select name="{{ field }}" style="width: 100%; padding: 8px;">
+                        <option value="">-- Ignoruj --</option>
+                        {% for header in headers %}
+                        <option value="{{ header }}" {% if mapping[field]==header %}selected{% endif %}>
+                            {{ header }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+                {% endfor %}
+
+                <div class="actions">
+                    <button type="submit" style="width: 100%; padding: 15px; font-size: 1.1em;">Zatwierdź i Przejdź do
+                        Importu >></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
